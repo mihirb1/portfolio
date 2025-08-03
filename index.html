@@ -19,7 +19,7 @@
           <li><a href="#education">Education</a></li>
           <li><a href="#publications">Publications</a></li>
           <li><a href="#skills">Skills</a></li>
-          <li><a href="#certifications">Certifications</a></li>
+          <!-- <li><a href="#certifications">Certifications</a></li> -->
           <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
@@ -39,7 +39,7 @@
           <li><a href="#education" onclick="toggleMenu()">Education</a></li>
           <li><a href="#publications" onclick="toggleMenu()">Publications</a></li>
           <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
-          <li><a href="#certifications" onclick="toggleMenu()">Certifications</a></li>
+          <!-- <li><a href="#certifications" onclick="toggleMenu()">Certifications</a></li> -->
           <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
 
 
@@ -52,16 +52,16 @@
 
     <section id="profile">
       <div class="section__pic-container">
-        <img src="./assets/linkedin.jpeg" alt="John Doe profile picture" />
+        <img src="./assets/linkedin.jpg" alt="John Doe profile picture" width="600px"/>
       </div>
       <div class="section__text">
         <p class="section__text__p1">Hi, I'm</p>
         <h1 class="title">Mihir Borkar</h1>
         <p class="section__text__p2">Data Science Student @ UC Irvine</p>
-        <div class="btn-container">
+        <div class="btn-container-main">
           <button
             class="btn btn-color-2"
-            onclick="window.open('./assets/Mihir_Borkar____Data_Science_Resume.pdf')"
+            onclick="window.open('./assets/Mihir_Borkar____FIX_Software_Engineer_Resume (3).pdf')"
           >
             View Resume
           </button>
@@ -102,13 +102,13 @@
 
           <div class="text-container">
             <p>
-I am a data-driven and collaborative rising senior in Data Science at UC Irvine with a 3.8 GPA, previously earning a 3.9 at San Jose State University. I am currently pursuing research at the Ding Lab, where I contribute to an AI-based GUI for segmenting cell nuclei, with plans to expand to full-cell segmentation.
+                Hi! My name is Mihir and I am a rising senior majoring in Data Science at UC Irvine. I enjoy building things that combine machine learning, cloud systems, and real-world applications, especially when they involve AI agents or LLMs. I have co-authored a published paper at MIT on fairness-accuracy tradeoffs in lending, where I applied NSGA-II and Particle Swarm Optimization to evaluate how different models balance preditive accuracy with fairness constraints across protected groups.
+            </p>  
+            <p>
+                I am currently interning at SimInsights, where I am building LLM-based multi-agent systems and LangGraph pipelines to generate interactive XR simulations from natural language. I contributed to SimGenie, an AI-powered web app that enables users to create XR simulations from natural language using Next.js and TypeScript. I also developed backend APIs that convert LLM outputs into interactive simulations for training.         
             </p>
             <p>
-I am especially interested in AI agents, LLMs, and cloud systems to build intelligent solutions across domains such as healthcare and automation. At MIT, I co-authored a published study on fairness-accuracy tradeoffs in lending systems, applying NSGA-II and Particle Swarm Optimization. I have developed scalable AI tools and cloud pipelines through internships, hackathons, and projects using AWS Lambda, Apache Spark, Flask, and Docker.
-            </p>
-            <p>
-I am currently pursuing the AWS Data Engineer Associate certification and seeking opportunities to apply machine learning, cloud infrastructure, and AI agents to real-world challenges. I am open to full-time and internship opportunities—feel free to contact me below.
+                Outside of academics, I enjoy participating in hackathons, especially those that involve creative problem-solving with AI or cloud infrastructure. I am currently pursuing the AWS Data Engineer Associate certification, and in my free time, I love playing basketball, piano, and spending time outdoors. I am actively exploring internship and full-time opportunities — feel free to reach out below!
             </p>
           </div>
         </div>
@@ -121,6 +121,31 @@ I am currently pursuing the AWS Data Engineer Associate certification and seekin
       <div class="timeline-wrapper">
         <div class="timeline-container">
 
+          <!-- SimInsights Internship -->
+
+          <div class="timeline-entry">
+            <div class="timeline-icon">
+              <span>&#10003;</span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-card">
+                <div class="timeline-header">
+                  <h2>SimInsights</h2>
+                  <h3>Software Engineer Intern </h3>
+                  <h3>June 2025 - Present</h3>
+                </div>
+                <ul>
+                  <li>Developed a tool that analyzes user-uploaded videos using Gemini-Flash-2.5 and generates interactive VR training simulations through LangChain and LangGraph agents</li>
+                  <li>Configured AWS S3 buckets for uploads, enabling scalable storage, reliability, and fast access to 857 simulations and 2,515 assets</li>
+                  <li>Expedited manual build time from 800 to 120 hours, enabling creation of 500 simulations in 2 months for client delivery</li>
+                  <li>Integrated Auth0 and JWT-based access control to securely launch simulations for authenticated users with Hyperskill memberships</li>
+                  <li>Designed RESTful APIs and a frontend built in Next.js using TypeScript to manage simulation metadata and asset indexing</li>
+
+                </ul>
+                <img src="./assets/siminsights.png" alt="SimInsights Logo" width="100px" class="adjust-logo"/>
+              </div>
+            </div>
+          </div>
 
           <!-- Hackathon Participant -->
           <div class="timeline-entry">
@@ -130,8 +155,8 @@ I am currently pursuing the AWS Data Engineer Associate certification and seekin
             <div class="timeline-content">
               <div class="timeline-card">
                 <div class="timeline-header">
-                  <h2>Hackathon Participant</h2>
-                  <h3>Hack at University of California, Irvine – Irvine, CA</h3>
+                  <h2>Hackathon at UCI</h2>
+                  <h3>Hackathon Participant</Param></h3>
                   <h3>September 2024 - Present</h3>
                 </div>
                 <ul>
@@ -154,15 +179,15 @@ I am currently pursuing the AWS Data Engineer Associate certification and seekin
             <div class="timeline-content">
               <div class="timeline-card">
                 <div class="timeline-header">
-                  <h2>Research Assistant</h2>
-                  <h3>Massachusetts Institute of Technology – Cambridge, MA</h3>
+                  <h2>Massachusetts Institute of Technology</h2>
+                  <h3>Research Assistant</h3>
                   <h3>Sep 2022 – Sep 2024</h3>
                 </div>
                 <ul>
-                  <li>Achieved 94.29% accuracy with fairness metrics (0.04 individual, 0.06 group) using XGBoost with ROC-based postprocessing on the German Credit dataset</li>
-                  <li>Designed an end-to-end evaluation framework using NSGA-II, Genetic Algorithms, and Particle Swarm Optimization for fairness/accuracy tradeoff modeling</li>
-                  <li>Applied advanced causal inference and AUC-based metrics for robust classification benchmarking</li>
-                  <li>Published peer-reviewed findings in MAKE Journal: <a href="https://www.mdpi.com/2504-4990/6/3/105" target="_blank">mdpi.com/2504-4990/6/3/105</a></li>
+                  <li>Published a peer-reviewed paper on multiobjective fairness-accuracy optimization: <a href="https://www.mdpi.com/2504-4990/6/3/105">mdpi.com/2504-4990/6/3/105</a> </li>
+                  <li>Achieved 94.29% accuracy with fairness scores (individual: 0.04, group: 0.06) using XGBoost and Reject Option Classification
+                  <li>Built an optimization model using NSGA-II, Genetic Algorithms, and Particle Swarm Optimization to balance fairness and accuracy
+                  <li>Tuned classification thresholds to optimize class separation, reaching 0.92 AUC on ROC and PR curves
                 </ul>
                 <img src="./assets/mit.jpg" alt="MIT logo" class="timeline-logo" />
               </div>
@@ -179,7 +204,7 @@ I am currently pursuing the AWS Data Engineer Associate certification and seekin
               <div class="timeline-card">
                 <div class="timeline-header">
                   <h2>Software Engineer Intern</h2>
-                  <h3>Google – San Jose, CA</h3>
+                  <h3>Google CSSI – San Jose, CA</h3>
                   <h3>June 2022 – August 2022</h3>
                 </div>
                 <ul>
@@ -198,7 +223,12 @@ I am currently pursuing the AWS Data Engineer Associate certification and seekin
     </section>
 
   <section id="projects">
+    <div class="section-header">
+      <p class="section__text__p1">What I've Built</p>
+      <h1 class="title">Projects</h1>
+    </div>
     <div class="project">
+      
       <div class="project-split-container slideshow-wrapper">
         <!-- Slideshow -->
         <div class="project-image-left slideshow">
@@ -213,17 +243,17 @@ I am currently pursuing the AWS Data Engineer Associate certification and seekin
 
         <!-- Description -->
         <div class="project-description-right">
-          <h2 class="project-title-split">MediScan AI: Clinical Q&A + Recommendation System</h2>
+          <h2 class="project-title-split">MediScan AI: Clinical Recommendation System</h2>
           <p class="project-text">
 MediScan AI delivers real-time medical insights via an AI agent connected to Claude 3.7 through Bedrock. Users can fill out a dynamic form (AI agent), chat via Lex, or upload PDFs—parsed with Textract—to receive personalized recommendations. It integrates a custom SageMaker Random Forest classifier trained on structured EHR data to predict diagnoses, while all extracted data is processed into a structured S3 knowledge base.          </p>
           <p class="tech-label"><strong>Technologies Used:</strong></p>
           <div class="tech-tags">
             <span class="tech-badge">Python</span>
+            <span class="tech-badge">React</span>
             <span class="tech-badge">SageMaker</span>
+            <span class="tech-badge">S3</span>
             <span class="tech-badge">AWS Lambda</span>
             <span class="tech-badge">Textract</span>
-            <span class="tech-badge">S3</span>
-            <span class="tech-badge">React</span>
           </div>
           <div class="btn-container">
             <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/Jongmin035/MedScanAI'">View on GitHub</button>
@@ -247,18 +277,19 @@ MediScan AI delivers real-time medical insights via an AI agent connected to Cla
           <button class="next" onclick="changeSlide(1)">&#10095;</button>
         </div>
         <div class="project-description-right">
-          <h2 class="project-title-split">ZotTripper: Route Optimization Visualizer</h2>
+          <h2 class="project-title-split">ZotTripper: Route Optimization and Navigation Tool</h2>
           <p class="project-text">
             ZotTripper visualizes optimized campus routes by applying 2-opt, 3-opt, and Lin-Kernighan algorithms to 350+ geocoded addresses. The app benchmarks routes against greedy baselines and displays dynamic paths using the Google Maps API.
           </p>
           <p class="tech-label"><strong>Technologies Used:</strong></p>
           <div class="tech-tags">
             <span class="tech-badge">Python</span>
-            <span class="tech-badge">Node.js</span>
             <span class="tech-badge">React</span>
+            <span class="tech-badge">Node.js</span>
+            <span class="tech-badge">MySQL</span>
+            <span class="tech-badge">Docker</span>
             <span class="tech-badge">Google Maps API</span>
-            <span class="tech-badge">Pandas</span>
-            <span class="tech-badge">NumPy</span>
+            <span class="tech-badge">Melissa API</span>
           </div>
           <div class="btn-container">
             <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/kyleyuen-git/ZotTripper'">View on GitHub</button>
@@ -290,9 +321,12 @@ MediScan AI delivers real-time medical insights via an AI agent connected to Cla
             <span class="tech-badge">Python</span>
             <span class="tech-badge">Flask</span>
             <span class="tech-badge">MySQL</span>
+
+            <span class="tech-badge">Lambda</span>
+            <span class="tech-badge">EC2</span>
             <span class="tech-badge">Docker</span>
-            <span class="tech-badge">AWS Lambda</span>
-            <span class="tech-badge">Google Maps API</span>
+
+            <span class="tech-badge">BeautifulSoup</span>
           </div>
           <div class="btn-container">
             <button class="btn btn-color-2 project-btn" onclick="location.href='https://github.com/mihirb1/SmartCart'">View on GitHub</button>
@@ -376,7 +410,7 @@ MediScan AI delivers real-time medical insights via an AI agent connected to Cla
         <div class="project-description-right">
           <h2 class="project-title-split">CampusConnect: Social Event Platform</h2>
           <p class="project-text">
-            CampusConnect helps students explore 100+ campus events with like/save/share features and auto-expiring listings. Built with React + ShadCN, it includes Google Maps pins and a Dockerized Express API with full CRUD.
+            CampusConnect helps students explore 100+ campus events with like/save/share features and auto-expiring listings. Built with React + ShadCN, it includes Google Maps pins and a Dockerized Express API.
           </p>
           <p class="tech-label"><strong>Technologies Used:</strong></p>
           <div class="tech-tags">
@@ -400,20 +434,21 @@ MediScan AI delivers real-time medical insights via an AI agent connected to Cla
    
 
 <section id="education">
-  <h1 class="title">Education</h1>
+  <div class="section-header">
+    <p class="section__text__p1">Academic Background</p>
+    <h1 class="title">Education</h1>
+  </div>
   <div class="edu-sec">
   <div class="edu-card">
     <h2>University of California, Irvine</h2>
     <h3><strong>Bachelor of Science in Data Science </strong></h3>
     <h3><strong> Sep 2024 - June 2026 </strong></h3>
+    <h3><strong>GPA:</strong> 3.8</h3>
 
-    <h3><strong>Expected Graduation: June 2024</strong></h3>
+    <h3><strong>Expected Graduation: June 2026</strong></h3>
     <p class="subdued">Organizations: ICS Student Council, Hack at UCI, AI at UCI</p>
 
-
-    <p><strong>GPA:</strong> 3.755</p>
-
-
+ 
     <div class="edu-subsection">
       <p><strong>Relevant Coursework:</strong></p>
       <ul class="edu-list">
@@ -442,6 +477,7 @@ MediScan AI delivers real-time medical insights via an AI agent connected to Cla
     <h2>San Jose State University</h2>
     <h3><strong>Bachelor of Science in Computer Science</strong></h3>
     <h3><strong>August 2022 - May 2024</strong></h3>
+    <h3><strong>GPA:</strong> 3.9</h3>
 
     <h3><strong>Transferred to UC Irvine</strong></h3>
 
@@ -449,8 +485,8 @@ MediScan AI delivers real-time medical insights via an AI agent connected to Cla
     <!-- <p class="subdued">Organizations: ICS Student Council, Hack at UCI, AI at UCI</p> -->
 
 
-    <p><strong>GPA:</strong> 3.882</p>
-
+    <br>
+    
 
     <div class="edu-subsection">
       <p><strong>Relevant Coursework:</strong></p>
@@ -469,6 +505,8 @@ MediScan AI delivers real-time medical insights via an AI agent connected to Cla
 
 
     <div class="edu-subsection">
+      <br>
+      <br>
       <p><strong>Awards & Scholarships:</strong></p>
       <div class="edu-badges">
         <span class="badge">Dean's Honor List (All Semesters: 4x)</span>
@@ -481,7 +519,10 @@ MediScan AI delivers real-time medical insights via an AI agent connected to Cla
 
 
     <section id="publications">
+    <div class="section-header">
+      <p class="section__text__p1">Published Papers</p>
       <h1 class="title">Publications</h1>
+    </div>
 
       <div class="publication-box">
         <div class="pub-card">
@@ -504,41 +545,64 @@ MediScan AI delivers real-time medical insights via an AI agent connected to Cla
     </section>
 
 
+<section id="skills">
+  <div class="section-header">
+    <p class="section__text__p1">Technical Proficiencies</p>
+    <h1 class="title">Skills</h1>
+  </div>
+  <div class="skills-grid" id="reduce-marg">
+  <!-- Row 1 -->
+  <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" /><span>Python</span></div>
+  <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" /><span>Java</span></div>
+  <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++" /><span>C++</span></div>
 
-    <section id="skills">
-      <h1 class="title">Skills</h1>
+  <!-- Row 2 -->
+  <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" /><span>JavaScript</span></div>
+  <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" /><span>TypeScript</span></div>
+  <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" /><span>MySQL</span></div>
 
-      <div class="details-container">
-        <div class="exp">
-          <p><strong>Languages:</strong> Python, Java, C++, R, MySQL, Microsoft SQL, JavaScript, HTML, CSS</p>
-          <p><strong>Frameworks/Libraries:</strong> Reactjs, Flask, Pandas, PyTorch, Scikit-learn, Matplotlib, TensorFlow, NumPy, Seaborn, Tableau</p>
-          <p><strong>Tools/Software:</strong> AWS, Nginx, Git, Google Gemini-1.5, Tesseract OCR, Pytesseract</p>
-          <p><strong>Scripting & Automation:</strong> PowerShell, Bash, Docker, GitHub Actions, MS Word, Excel, PowerPoint, SAS</p>
-        </div>
+  <!-- Row 3 -->
+  <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" /><span>React</span></div>
+  <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" /><span>Next.js</span></div>
+  <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" /><span>Node.js</span></div>
+
+  <!-- Row 4 -->
+  <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" /><span>Express</span></div>
+  <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" /><span>Flask</span></div>
+  <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy" /><span>NumPy</span></div>
+
+  <!-- Row 5 -->
+  <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" /><span>TensorFlow</span></div>
+  <div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" /><span>Git</span></div>
+  <div class="skill-icon"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Amazon_Web_Services_Logo.svg/800px-Amazon_Web_Services_Logo.svg.png" alt="AWS Logo" /><span>AWS</span></div>
+
+  </div>
+</section>
+
+
+
+    <!-- <section id="certifications">
+      <div class="section-header">
+        <p class="section__text__p1">Personal Learning</p>
+        <h1 class="title">Certifications</h1>
       </div>
-    </section>
-
-
-    <section id="certifications">
-      <p class="section__text__p1">Professional Certifications</p>
-      <h1 class="title">Certifications</h1>
-      <div class="cert-container">
+      <div class="cert-container"> -->
         <!-- AWS Data Engineer -->
-        <div class="cert-card">
+        <!-- <div class="cert-card">
           <h2>AWS Data Engineer Associate</h2>
           <p><em>In Progress</em></p>
-        </div>
+        </div> -->
 
 
         <!-- Google Data Analytics -->
-        <div class="cert-card">
-          <h2 class="add-margin">Google Data Analytics</h2>
+        <!-- <div class="cert-card">
+          <h2 class="add-margin">Google Data Analytics Professional</h2>
           <p><em>In Progress</em></p>
-        </div>
+        </div> -->
 
 
         <!-- Google Foundations of Cybersecurity -->
-        <div class="cert-card">
+        <!-- <div class="cert-card">
           <h2>Google Foundations of Cybersecurity</h2>
           <p><em>Complete</em></p>
           <a href="https://coursera.org/share/fa42a8806adc145232d81e4f5e28f888" target="_blank" rel="noopener">
@@ -546,12 +610,14 @@ MediScan AI delivers real-time medical insights via an AI agent connected to Cla
           </a>
         </div>
       </div>
-    </section>
+    </section> -->
 
 
     <section id="contact">
-      <p class="section__text__p1">Get in Touch</p>
-      <h1 class="title">Contact Me</h1>
+      <div class="section-header">
+        <p class="section__text__p1">Let's Connect</p>
+        <h1 class="title">Contact Me</h1>
+      </div>
       <div class="contact-info-upper-container">
         <div class="contact-info-container">
           <img
@@ -593,6 +659,7 @@ MediScan AI delivers real-time medical insights via an AI agent connected to Cla
     </footer>
    
     <script src="script.js"></script>
+    <script src="scrollReveal.js"></script>
   </body>
 </html>
 

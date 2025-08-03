@@ -16,7 +16,6 @@ html {
 }
 
 
-
 /* TRANSITION */
 
 a,
@@ -25,6 +24,10 @@ a,
 }
 
 /* DESKTOP NAV */
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
 
 nav,
 .nav-links {
@@ -155,16 +158,12 @@ a:hover {
 /* Existing grid layout */
 /* Certifications Section */
 #certifications {
+  margin-top: -10rem;
   padding: 4rem 2rem;
-  background-color: #f9f9f9;
   text-align: center;
-  margin-bottom: -10rem;
+  margin-bottom: -20rem;
 }
 
-#certifications .title {
-  font-size: 2rem;
-  margin-bottom: 1.5rem;
-}
 
 .cert-container {
   display: grid;
@@ -202,6 +201,19 @@ a:hover {
 .cert-card a:hover {
   text-decoration: underline;
 }
+.cert-card:hover,
+.details-container:hover,
+.project:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+.icon:hover,
+.contact-icon:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+  transition: all 0.3s ease;
+}
 
 .shrink-text {
   font-size: 25px;
@@ -213,7 +225,6 @@ a:hover {
 /* Publications Section */
 #publications {
   padding: 4rem 2rem;
-  background-color: #f9f9f9;
   text-align: center;
 }
 
@@ -334,6 +345,21 @@ section {
   height: auto;
 }
 
+.section-header {
+  text-align: center;
+  margin-bottom: 2.5rem; /* Adjust spacing between header and section content */
+}
+
+.section__text__p1 {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 0.5rem;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 0; /* remove conflicting margin if needed */
+}
 
 
 /* PROFILE SECTION */
@@ -391,6 +417,12 @@ section {
 }
 
 /* BUTTONS */
+.btn-container-main {
+  display: flex;
+  justify-content: center;  /* Aligns buttons to the left */
+  gap: 1rem;                     /* Space between buttons */
+  margin-top: 2rem;
+}
 
 .btn-container {
   display: flex;
@@ -677,7 +709,7 @@ article .icon {
 
 .color-container {
   border-color: rgb(163, 163, 163);
-  background: rgb(250, 250, 250);
+  background: rgb(255, 255, 255);
 }
 
 .project-img {
@@ -713,6 +745,7 @@ article .icon {
   justify-content: center;
   flex-direction: column;
   height: 70vh;
+  padding-top: 1rem;
 }
 
 .contact-info-upper-container {
@@ -721,8 +754,8 @@ article .icon {
   border-radius: 2rem;
   border: rgb(53, 53, 53) 0.1rem solid;
   border-color: rgb(163, 163, 163);
-  background: (250, 250, 250);
-  margin: 2rem auto;
+  background: (255, 255, 255);
+  margin: 1rem auto;
   padding: 0.5rem;
 }
 
@@ -838,11 +871,13 @@ footer p {
 }
 
 #education {
+  margin-top: 1rem;
   padding: 4rem 2rem;
   text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
+  margin-bottom: -2rem;
 }
 
 
@@ -880,16 +915,67 @@ footer p {
   height: auto;
 }
 
-#education {
-  padding: 4rem 2rem;
-  text-align: center;
+.adjust-logo {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  height: auto;
 }
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, auto); /* use auto to avoid stretching */
+  justify-content: center; /* ✅ center the entire grid block */
+  gap: 2rem;
+  padding: 2rem 1rem;
+}
+
+
+.skill-icon {
+  background-color: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  width: 200px;          /* ✅ Set fixed width */
+  max-width: unset;      /* ✅ Remove max-width override */
+}
+
+.skill-icon:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+}
+
+.skill-icon img {
+  height: 50px;
+  width: 50px;
+  object-fit: contain;
+  margin-bottom: 0.5rem;
+}
+#skills {
+  margin-bottom: 10rem; /* or more depending on overlap */
+}
+
+.skill-icon span {
+  display: block;
+  margin-top: 0.5rem;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+
 
 #education .title {
   font-size: 2.5rem;
-  margin-bottom: 2rem;
+  margin-bottom: 0.5rem;
 }
-
+#reduce-marg {
+  margin-top: -2rem;
+}
 .edu-card {
   background-color: white;
   border: 1px solid #ddd;
@@ -1043,13 +1129,18 @@ footer p {
 }
 
 .tech-label {
-  margin: 0.5rem 0 0.25rem;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem; /* space between label and badges */
   font-weight: 600;
 }
 
 .tech-tags {
-  margin-bottom: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem; /* space between badges and buttons */
 }
+
 
 .tech-badge {
   background-color: #e0e0e0;
@@ -1065,4 +1156,15 @@ footer p {
   border-radius: 8px;
   margin-bottom: 2.5rem; /* ✅ Adds spacing between cards */
   background-color: #fff;
+}
+
+.hidden-section {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.visible-section {
+  opacity: 1;
+  transform: translateY(0);
 }
